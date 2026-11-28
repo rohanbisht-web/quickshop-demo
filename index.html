@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickShop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet"   href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <p style="background:#fff3cd;text-align:center;padding:6px;margin:0;">
+Learning project. Not affiliated with any company. Don't enter real details.
+</p>
+<header>
+    <div class="navbar">
+    <div class="nav-logo border">
+        <div class="logo">Quick<span>Shop</span></div>
+    </div>    
+    <div class="nav-address border">
+    <p class="address-one">Deliver to</p>
+    <div class="add-icon">
+    <i class="fa-solid fa-location-dot"></i>
+    <p class="address-second">India</p>
+    </div>
+    </div>
+    <div class="nav-search">
+        <select class="search-select">
+        <option value="all">All</option>    
+        <option value="fashion">Fashion</option>
+        <option value="electronics">Electronics</option>
+        <option value="home">Home</option>
+        </select>
+        <input placeholder="Search QuickShop" class="search-input">
+        <div class="search-icon">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+    </div>
+    <div class="nav-signin border">
+        <p><span>Hello, sign in</span></p>
+        <p class="nav-second">Account & list</p>
+    </div>
+
+     <div class="nav-return border">
+        <p><span>Returns</span></p>
+        <p class="nav-second">& orders</p>
+    </div>
+
+    <div class="nav-cart border" onclick="viewCart()" style="cursor:pointer">
+        <i class="fa-solid fa-cart-arrow-down"></i>
+        <p class="my-cart">Cart</p>
+        <span id="cart-badge">0</span>
+    </div>
+    </div>
+    <div class="panel">
+        <div class="panel-all">
+            <i class="fa-solid fa-bars"></i>
+            All
+        </div>
+        <div class="panel-ops">
+            <p>Amazon Pay</p>
+            <p>Mobiles</p>
+            <p>Today's Deals</p>
+            <p>Coupons</p>
+            <p>Flights</p>
+            <p>Electronics</p>
+            <p>Video Games</p>
+            <p>New Releases</p>
+            <p>Bestsellers</p>
+            <p>Fashion</p>
+        </div>
+        <div class="right">
+            <i class="fa-solid fa-check"></i>
+        </div>
+             <div class="deals">
+                <p>Great Indian Festival|Shops early deals now</p>
+             </div>
+    </div>
+</header>
+<div class="hero-section">
+    <div class="hero-msg">
+        <p>Welcome to QuickShop! Browse our exclusive collection of products with fast local delivery.</p>
+    </div>
+</div>
+<div class="shop-section">
+    <div class="box1 box">
+        <div class="box-content">
+            <h2>Clothes</h2>
+        <div class="box-img" style="background-image:url('box1_image.jpg')"></div>
+        <div class="product-rating">
+                <span class="rating-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <i class="fa-regular fa-star"></i>
+                </span>
+                <span class="rating-count">3.8 (840)</span>
+            </div>
+            <div class="product-price">
+    <span class="price-symbol">₹</span>
+    <span class="price-main">1,499</span>
+    <span class="price-mrp">₹2,999</span>
+    <span class="price-discount">(50% off)</span>
+</div>
+<button class="add-to-cart-btn" onclick="addToCart('Clothes', 1499)">Add to Cart</button>
+        <p>see more</p>
+        </div>
+    </div>
+    <div class="box2 box"><div class="box-content">
+            <h2>Health & Personal Care</h2>
+        <div class="box-img" style="background-image:url('box2_image.jpg')"></div>
+        <div class="product-rating">
+                <span class="rating-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <i class="fa-regular fa-star"></i>
+                </span>
+                <span class="rating-count">3.5 (790)</span>
+            </div>
+            <div class="product-price">
+    <span class="price-symbol">₹</span>
+    <span class="price-main">499</span>
+    <span class="price-mrp">₹5,999</span>
+    <span class="price-discount">(20% off)</span>
+</div>
+<button class="add-to-cart-btn" onclick="addToCart('Health & Personal Care', 499)">Add to Cart</button>
+        <p>see more</p>
+        </div></div>
+    <div class="box3 box">
+        <div class="box-content">
+            <h2>furniture</h2>
+        <div class="box-img" style="background-image:url('box3_image.jpg')"></div>
+        <div class="product-rating">
+                <span class="rating-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </span>
+                <span class="rating-count">4.0 (1,140)</span>
+            </div>
+            <div class="product-price">
+    <span class="price-symbol">₹</span>
+    <span class="price-main">40,499</span>
+    <span class="price-mrp">₹44,999</span>
+    <span class="price-discount">(10% off)</span>
+</div>
+<button class="add-to-cart-btn" onclick="addToCart('Furniture', 40499)">Add to Cart</button>
+        <p>see more</p>
+        </div>
+    </div>
+    <div class="box4 box">
+         <div class="box-content">
+            <h2>Electronic </h2>
+        <div class="box-img" style="background-image:url('box4_image.jpg')"></div>
+        <div class="product-rating">
+                <span class="rating-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                </span>
+                <span class="rating-count">4.5 (1,240)</span>
+            </div>
+            <div class="product-price">
+    <span class="price-symbol">₹</span>
+    <span class="price-main">99,499</span>
+    <span class="price-mrp">₹1,10,999</span>
+    <span class="price-discount">(30% off)</span>
+</div>
+<button class="add-to-cart-btn" onclick="addToCart('Electronics', 99499)">Add to Cart</button>
+        <p>see more</p>
+        </div>
+    </div>
+    <div class="box">
+        <div class="box-content">
+            <h2>Beauty picks</h2>
+        <div class="box-img" style="background-image:url('box5_image.jpg')"></div>
+        <div class="product-rating">
+                <span class="rating-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                </span>
+                <span class="rating-count">4.4 (1,110)</span>
+            </div>
+            <div class="product-price">
+    <span class="price-symbol">₹</span>
+    <span class="price-main">4,499</span>
+    <span class="price-mrp">₹5,999</span>
+    <span class="price-discount">(40% off)</span>
+</div>
+<button class="add-to-cart-btn" onclick="addToCart('Beauty Picks', 4499)">Add to Cart</button>
+        <p>see more</p>
+        </div>
+    </div>
+    <div class="box"><div class="box-content">
+            <h2>Papit</h2>
+        <div class="box-img" style="background-image:url('box6_image.jpg')"></div>
+        <div class="product-rating">
+                <span class="rating-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </span>
+                <span class="rating-count">3 (650)</span>
+            </div>
+            <div class="product-price">
+    <span class="price-symbol">₹</span>
+    <span class="price-main">1,599</span>
+    <span class="price-mrp">₹1,999</span>
+    <span class="price-discount">(30% off)</span>
+</div>
+<button class="add-to-cart-btn" onclick="addToCart('Papit', 1599)">Add to Cart</button>
+        <p>see more</p>
+        </div></div>
+    <div class="box">
+        <div class="box-content">
+            <h2>New arrivals in Toys</h2>
+        <div class="box-img" style="background-image:url('box7_image.jpg')"></div>
+        <div class="product-rating">
+                <span class="rating-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                </span>
+                <span class="rating-count">4.8 (1,240)</span>
+            </div>
+            <div class="product-price">
+    <span class="price-symbol">₹</span>
+    <span class="price-main">999</span>
+    <span class="price-mrp">₹1,999</span>
+    <span class="price-discount">(60% off)</span>
+</div>
+<button class="add-to-cart-btn" onclick="addToCart('Toys', 999)">Add to Cart</button>
+        <p>see more</p>
+        </div>
+    </div>
+    <div class=" box">
+         <div class="box-content">
+            <h2>New model Dresses</h2>
+        <div class="box-img" style="background-image:url('box8_image.jpg')"></div>
+        <div class="product-rating">
+                <span class="rating-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+
+                </span>
+                <span class="rating-count">5.0 (1,540)</span>
+            </div>
+            <div class="product-price">
+    <span class="price-symbol">₹</span>
+    <span class="price-main">2,499</span>
+    <span class="price-mrp">₹4,999</span>
+    <span class="price-discount">(40% off)</span>
+</div>
+<button class="add-to-cart-btn" onclick="addToCart('Dresses', 2499)">Add to Cart</button>
+        <p>see more</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="foot-panel1">
+        Back to Top
+    </div>
+    <div class="foot-panel2">
+        <ul>
+            <p>Get to Know Us</p>
+                    <a>About Us</a>
+                    <a>Careers</a>
+                    <a>Press Releases</a>
+                    <a>QuickShop Science</a>
+        </ul>
+        <ul>
+            <p>Connect with Us</p>
+                    <a>Facebook</a>
+                    <a>Twitter</a>
+                    <a>Instagram</a>
+        </ul>
+        <ul>
+            <p>Make Money with Us</p>
+                    <a>Sell on QuickShop</a>
+                    <a>Sell under QuickShop Accelerator</a>
+                    <a>Protect and Build Your Brand</a>
+                    <a>QuickShop Global Selling</a>
+                    <a>Supply to QuickShop</a>
+                    <a>Become an Affiliate</a>
+                    <a>Fulfilment by QuickShop</a>
+                    <a>Advertise Your Products</a>
+                    <a>QuickShop Pay on Merchants</a>
+        </ul>
+        <ul>
+           <p> Let Us Help You</p>
+                    <a>Your Account</a>
+                    <a>Returns Centre</a>
+                    <a>Recalls and Product Safety Alerts</a>
+                    <a>100% Purchase Protection</a>
+                    <a>QuickShop App Download</a>
+                    <a>Help</a>
+        </ul>
+    </div>
+    <div class="foot-panel">
+        <div class="logo">Quick<span>Shop</span></div>
+    </div>
+
+    <div class="foot-panel3">
+        <div class="pages">
+            <a>Conditions of Use & Sale</a>
+            <a>Privacy Notice</a>
+            <a>Interest-Based Ads</a>
+        </div>
+        <div class="copyright">
+            © 2026, QuickShop.com, Inc. or its affiliates
+        </div>
+    </div>
+</footer>
+</body>
+</html>
